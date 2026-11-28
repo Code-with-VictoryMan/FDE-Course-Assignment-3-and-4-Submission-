@@ -16,7 +16,7 @@ This repository contains the completed Jupyter Notebook (`250200330_SaiSravan_Se
 
 # Assignment 4: Loading Data into Supabase (All 8 Tasks)
 
-This repository also includes the completed Jupyter Notebook (`250200330_SaiSravan_Sec-2_lab_exam_ass4.ipynb`) for loading all eight scraped CSV datasets into **Supabase (PostgreSQL)** via Python (`psycopg2`).
+This repository also includes the completed Jupyter Notebook (`250200330_SaiSravan_Sec-2_lab_exam_ass4.ipynb`) for loading all eight scraped CSV datasets into **Supabase (PostgreSQL)** via Python.
 
 - **Supabase Project URL:** `https://rgxyfgsldzcypvrzhgys.supabase.co`
 
