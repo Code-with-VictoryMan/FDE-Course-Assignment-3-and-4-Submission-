@@ -1,6 +1,6 @@
 # Assignment 3: Web Scraping and Data Analysis (All 8 Tasks)
 
-This repository contains the completed Jupyter Notebook (`Assignment_3_Web_Scraping_All_8_Tasks.ipynb`), scraped CSV datasets, and `matplotlib` 4-panel dashboards for all eight web scraping and data analysis tasks.
+This repository contains the completed Jupyter Notebook (`250200330_SaiSravan_Sec-2_lab_exam_ass3.ipynb`), scraped CSV datasets, and `matplotlib` 4-panel dashboards for all eight web scraping and data analysis tasks.
 
 ## Tasks Included
 1. **Task 1**: Used Cars in Chennai (`cardekho.com`) → `task1_cardekho_cars.csv`, `task1_dashboard.png`
@@ -17,4 +17,4 @@ This repository contains the completed Jupyter Notebook (`Assignment_3_Web_Scrap
 - `requests`, `beautifulsoup4`, `pandas`, `numpy`, `matplotlib`
 
 ## Usage
-Open and run `Assignment_3_Web_Scraping_All_8_Tasks.ipynb` in Jupyter Notebook / JupyterLab / VS Code.
+Open and run `250200330_SaiSravan_Sec-2_lab_exam_ass3.ipynb` in Jupyter Notebook / JupyterLab / VS Code.
