@@ -12,6 +12,3 @@ This repository contains the completed Jupyter Notebook (`250200330_SaiSravan_Se
 7. **Task 7**: Used Furniture Listings (`secondhandbazaar.in`) → `task7_secondhand_furniture.csv`, `task7_dashboard.png`
 8. **Task 8**: Best-Selling Books (`flipkart.com`) → `task8_flipkart_books.csv`, `task8_dashboard.png`
 
-## Requirements
-- Python 3.10+
-- `requests`, `beautifulsoup4`, `pandas`, `numpy`, `matplotlib`
