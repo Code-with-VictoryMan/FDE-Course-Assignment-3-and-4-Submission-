@@ -18,6 +18,8 @@ This repository contains the completed Jupyter Notebook (`250200330_SaiSravan_Se
 
 This repository also includes the completed Jupyter Notebook (`250200330_SaiSravan_Sec-2_lab_exam_ass4.ipynb`) for loading all eight scraped CSV datasets into **Supabase (PostgreSQL)** via Python (`psycopg2`).
 
+- **Supabase Project URL:** `https://rgxyfgsldzcypvrzhgys.supabase.co`
+
 ## Steps Performed
 1. Connected to the Supabase PostgreSQL server using `SUPABASE_DB_URL` from `.env` (excluded from Git via `.gitignore`).
 2. Created all 8 tables in Supabase programmatically via Python DDL (`CREATE TABLE IF NOT EXISTS ...`).
